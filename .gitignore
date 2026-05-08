@@ -35,6 +35,13 @@ migrate_working_dir/
 /build_arm64/
 /arm64_release/
 /android/build/
+/android/.gradle/
+/android/local.properties
+/ios/Flutter/ephemeral/
+/ios/Flutter/flutter_export_environment.sh
+/ios/Flutter/Generated.xcconfig
+/linux/flutter/ephemeral/
+/macos/Flutter/ephemeral/
 
 # Symbolication related
 app.*.symbols
