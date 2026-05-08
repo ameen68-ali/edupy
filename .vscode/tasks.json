@@ -1,0 +1,28 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "run-flutter-android",
+			"type": "shell",
+			"command": "flutter",
+			"args": [
+				"run",
+				"-d",
+				"rky",
+				"an00"
+			],
+			"isBackground": true
+		},
+		{
+			"label": "run-flutter-android",
+			"type": "shell",
+			"command": "flutter",
+			"args": [
+				"run",
+				"-d",
+				"A9TR9X2927W02127"
+			],
+			"isBackground": true
+		}
+	]
+}
