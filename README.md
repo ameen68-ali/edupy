@@ -1,14 +1,46 @@
 # EduPy
 
-Offline Jupyter-style notebooks on Android: code and Markdown cells, local Python execution via [Chaquopy](https://chaquo.com/chaquopy/), and per-project datasets and plots—without a remote kernel.
+<p align="center">
+  <img src="assets/logo/edupy_logo.png" width="180" alt="EduPy — Jupyter-style Python notebooks running on Android">
+</p>
 
-> Version 0.1.0 (see `pubspec.yaml`). Developed by Ameen Ali.
+<p align="center">
+  <a href="https://github.com/ameen68-ali/edupy/releases/latest"><img alt="Download APK" src="https://img.shields.io/github/v/release/ameen68-ali/edupy?style=for-the-badge&label=Download%20APK&color=2ea043"></a>
+  <img alt="Platform" src="https://img.shields.io/badge/Android-7.0%2B%20arm64--v8a-brightgreen?style=for-the-badge">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3.10-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img alt="Flutter" src="https://img.shields.io/badge/Flutter-3.8%2B-02569B?style=for-the-badge&logo=flutter&logoColor=white">
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge"></a>
+</p>
+
+**Jupyter-style notebooks that run Python entirely on your phone.**
+
+Code and Markdown cells, per-project `data/` and `outputs/` folders, real Matplotlib figures, and a scientific stack that ships with the app (NumPy, Pandas, Matplotlib, SciPy, scikit-learn). No server, no remote kernel, no internet connection needed once installed.
+
+### Why this exists
+
+Most ways to run Python on Android either stream your code to a remote machine (so you need a connection, an account, and you send your data somewhere) or stop at a REPL with no cells, no plots, and no files. EduPy embeds CPython in-process with [Chaquopy](https://chaquo.com/chaquopy/) and keeps the notebook model: the kernel runs on the device, state persists between cells, and your work survives a flight, a classroom with no Wi-Fi, or an air-gapped lab.
+
+### Try it in 30 seconds
+
+1. Download the [latest APK](https://github.com/ameen68-ali/edupy/releases/latest) and install it (you may need to allow installs from your browser or file manager).
+2. Open EduPy and create a project from a template.
+3. Run the first cell:
+
+```python
+import numpy as np, matplotlib.pyplot as plt
+x = np.linspace(0, 6.28, 200)
+plt.plot(x, np.sin(x)); plt.title("hello from your phone")
+```
+
+> ⚠️ **arm64 only.** The bundled Python and wheel set target `arm64-v8a`, which covers virtually every phone from 2018 onward. x86_64 emulators require a custom build — see [Building for release](#building-for-release).
 
 ---
 
 ## Table of contents
 
+- [Try it in 30 seconds](#try-it-in-30-seconds)
 - [Overview](#overview)
+
 - [Features](#features)
 - [Technology](#technology)
 - [Prerequisites](#prerequisites)
@@ -70,7 +102,7 @@ EduPy targets instructors and learners who want a notebook workflow on Android: 
 ## Getting started
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/ameen68-ali/edupy.git
 cd edupy
 flutter pub get
 flutter analyze lib    # optional
