@@ -32,7 +32,7 @@ x = np.linspace(0, 6.28, 200)
 plt.plot(x, np.sin(x)); plt.title("hello from your phone")
 ```
 
-> ⚠️ **arm64 only.** The bundled Python and wheel set target `arm64-v8a`, which covers virtually every phone from 2018 onward. x86_64 emulators require a custom build — see [Building for release](#building-for-release).
+> ⚠️ **arm64 only.** The bundled Python and wheel set target `arm64-v8a`, which covers virtually every phone from 2018 onward. x86_64 emulators require a custom build - see [Building for release](#building-for-release).
 
 ---
 
